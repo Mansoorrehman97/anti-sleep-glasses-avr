@@ -12,6 +12,22 @@ Made as a project for the Computer Organization and Assembly Language course.
 4. Timer2 interrupts flip the buzzer pin 2000 times per second, which makes a 1000 Hz tone.
 5. The alarm stops as soon as the eye opens. Normal blinks are too short to start it.
 
+## Hardware
+
+| Part | Job |
+|---|---|
+| Arduino Nano-style board (ATmega328P) | Reads the sensor and controls the alarm |
+| Eye sensor on the frame (likely infrared) | Detects whether the eye is open or closed |
+| Buzzer | Makes the alarm sound |
+| Indicator beside the buzzer (likely a red LED) | Alarm output |
+| Perfboard and wires | Hold and connect the parts |
+| Glasses frame | Holds the sensor near the eye |
+| USB cable | Gives 5 V power and uploads the program |
+
+The ATmega328P is an 8-bit AVR microcontroller with 32 KB flash, 2 KB SRAM and 1 KB EEPROM.
+
+An infrared eye sensor shines invisible light at the eye and measures the reflection. A closed eyelid usually reflects more light than an open eye, and the sensor turns the difference into a HIGH or LOW signal.
+
 ## Connections
 
 | Nano pin | Use |
