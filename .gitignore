@@ -1,0 +1,6 @@
+# Kept on this PC only
+backup/
+Viva-Guide.md
+
+# Build output
+*.elf
